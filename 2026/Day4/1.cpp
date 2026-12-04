@@ -31,6 +31,7 @@ int main() {
     }
     cout << ans << '\n';
     return 0;
-}
+} // O(n^2)
+  
 // 6110 <- too low
 // 8029  W
