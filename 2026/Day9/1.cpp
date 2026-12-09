@@ -90,7 +90,7 @@ int main() {
             if (nr < 0 || nr >= R || nc < 0 || nc >= C) continue;
             if (grid[nr][nc] == '#') continue;
             bool can_connect = false;
-            bool can_disconnect = (mask == 0);  // '#' never connects
+            bool can_disconnect = (mask == 0);  
             for (int s = 0; s < 6; ++s) {
                 if (mask & (1 << s)) {
                     if (SHAPES[s].dirs & DIR_BIT[d]) {
